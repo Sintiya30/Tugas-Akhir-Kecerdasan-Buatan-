@@ -1,0 +1,8 @@
+:root { --paper:#16243a; --surface:#0c1627; --ink:#edf4ff; --muted:#adbed6; --line:#334862; --accent:#80adff; }
+.stApp, [data-testid="stSidebar"], [data-testid="stHeader"] { color-scheme:dark; }
+.stApp :is(h1,h2,h3,p,label,small,summary,button,[data-testid="stMetricValue"],[data-testid="stSidebarNavLink"],code) { color:var(--ink); }
+.stApp [data-testid="stCaptionContainer"] p { color:var(--muted); }
+.stApp :is([data-baseweb="input"], [data-baseweb="textarea"], [data-baseweb="select"] > div, [role="listbox"], [data-testid="stFileUploaderDropzone"], [data-testid="stCodeBlock"] pre, [data-testid="stChatInput"], details, button[kind="secondary"], button[kind="header"]) { background:var(--paper); color:var(--ink); border-color:var(--line); }
+.stApp :is(input,textarea,[role="option"],[data-baseweb="select"] svg) { color:var(--ink); }
+.stApp [data-testid="stMarkdownContainer"] a { color:var(--accent); }
+

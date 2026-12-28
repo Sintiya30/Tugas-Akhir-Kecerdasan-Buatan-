@@ -1,0 +1,11 @@
+streamlit==1.68.0
+langchain-core==1.9.4
+langchain-text-splitters==1.2.0
+langchain-google-genai==4.6.0
+faiss-cpu==1.16.1
+sentence-transformers==5.7.0
+PyMuPDF==1.28.2
+python-dotenv==1.2.4
+numpy==2.5.5
+pydantic==2.14.4
+torch==2.15.0

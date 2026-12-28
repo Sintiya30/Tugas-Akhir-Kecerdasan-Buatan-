@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root { --paper:#fff; --surface:#f5f8fc; --ink:#172842; --muted:#516682; --line:#dce5f1; --accent:#2563eb; }
+html, body, .stApp, [data-testid="stMarkdownContainer"], input, textarea, button { font-family: Inter, system-ui, sans-serif; }
+.stApp, [data-testid="stHeader"], [data-testid="stBottomBlockContainer"] { background:var(--surface); color:var(--ink); }
+[data-testid="stSidebar"] { background:var(--paper); border-right:1px solid var(--line); }
+.docuchat-brand { display:flex; align-items:center; gap:.75rem; padding:.15rem 0 .65rem; }
+.docuchat-brand strong, .docuchat-brand small { display:block; color:var(--ink); }
+.docuchat-brand strong { font-size:1rem; letter-spacing:-.035em; }
+.docuchat-brand small { color:var(--muted); font-size:.68rem; margin-top:.1rem; }
+.docuchat-brand-icon { display:grid; flex:none; place-items:center; background:#2563eb; width:36px; height:36px; border-radius:11px; }
+.docuchat-brand-icon::after { content:''; width:14px; height:17px; border:2px solid #fff; border-radius:3px; background:linear-gradient(#fff,#fff) center/6px 2px no-repeat; }
+.docuchat-hero { display:flex; position:relative; align-items:center; justify-content:space-between; gap:2rem; overflow:hidden; min-height:168px; padding:1.85rem 2.2rem; border-radius:20px; background:#102347; color:#fff; box-shadow:0 8px 22px #10234718; }
+.stApp .docuchat-hero h1 { color:#fff; padding:0; margin:0 0 .45rem; font-size:clamp(2rem,5vw,3rem); }
+.stApp .docuchat-hero p { color:#c7d7f3; margin:0; }
+.docuchat-stack { position:relative; width:125px; height:104px; margin-right:2rem; flex:none; transform:rotate(-12deg); }
+.docuchat-stack i { position:absolute; width:73px; height:88px; border:1px solid #9ac1ff; border-radius:12px; background:#224474; }
+.docuchat-stack i:nth-child(2) { left:24px; top:8px; background:#2c5ba3; }
+.docuchat-stack i:nth-child(3) { left:48px; top:16px; background:#3679eb; }
+.docuchat-stack i:nth-child(3)::after { content:''; position:absolute; top:23px; left:15px; width:37px; height:27px; border-top:2px solid #e0edff; border-bottom:2px solid #e0edff; background:linear-gradient(#e0edff,#e0edff) center/100% 2px no-repeat; }
+.stMainBlockContainer { padding-top:3.4rem; max-width:1160px; padding-bottom:3rem; }
+h1,h2,h3 { letter-spacing:-.045em; }
+[data-testid="stCaptionContainer"] { color:var(--muted); }
+[data-testid="stMetric"], [data-testid="stVerticalBlockBorderWrapper"], [data-testid="stChatMessage"] {
+  border-radius:16px; background:var(--paper); border-color:var(--line);
+}
+[data-testid="stMetric"] { padding:1rem; box-shadow:0 4px 12px #152c4b0b; }
+[data-testid="stSidebarNavLink"] { border-radius:9px; }
+[data-testid="stSidebarNavLink"][aria-current="page"] { background:#2563eb1c; }
+[data-testid="stChatMessage"] { border:1px solid var(--line); padding:1rem; }
+[data-testid="stChatMessageContent"] p { overflow-wrap:anywhere; }
+div.stButton > button, div.stDownloadButton > button { border-radius:10px; }
+@media (max-width:640px) {
+  .stMainBlockContainer { padding:3.2rem 1rem 2rem; }
+  h1 { font-size:2rem; }
+  .docuchat-hero { min-height:135px; padding:1.25rem; }
+  .docuchat-stack { display:none; }
+}
+
